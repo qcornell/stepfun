@@ -1,0 +1,32 @@
+# Model weights (download via scripts, don't commit)
+models/
+*.gguf
+
+# Raw fetched sources (may contain non-redistributable content)
+sources/raw_html/
+sources/raw_md/
+sources/hf/
+sources/hf_datasets/
+
+# Cloned vendor repos
+vendor/
+
+# Downloaded datasets
+datasets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

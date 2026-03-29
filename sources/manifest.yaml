@@ -1,0 +1,128 @@
+# Source Manifest — Canonical URLs for all upstream references
+# This file documents where information in this repo comes from.
+# Last updated: 2026-03-29
+
+sources:
+  # === Official StepFun (Apache 2.0 or noted) ===
+
+  - id: hf-step-3.5-flash
+    url: https://huggingface.co/stepfun-ai/Step-3.5-Flash
+    type: model_card
+    license: Apache-2.0
+    notes: Primary model card with architecture, benchmarks, quickstart
+
+  - id: hf-step-3.5-flash-base
+    url: https://huggingface.co/stepfun-ai/Step-3.5-Flash-Base
+    type: model_card
+    license: Apache-2.0
+    notes: Pre-SFT base model card
+
+  - id: hf-step-3.5-flash-fp8
+    url: https://huggingface.co/stepfun-ai/Step-3.5-Flash-FP8
+    type: model_card
+    license: Apache-2.0
+    notes: FP8 quantized variant
+
+  - id: hf-step-3.5-flash-gguf
+    url: https://huggingface.co/stepfun-ai/Step-3.5-Flash-GGUF-Q4_K_S
+    type: model_weights
+    license: Apache-2.0
+    notes: Q4_K_S GGUF quantization (~111.5 GB, 12 shards)
+
+  - id: hf-step-3.5-flash-sft
+    url: https://huggingface.co/datasets/stepfun-ai/Step-3.5-Flash-SFT
+    type: dataset
+    license: Apache-2.0 AND CC-BY-NC-2.0
+    notes: "Dual-licensed. Both must be complied with simultaneously. Non-commercial constraint."
+
+  - id: github-step-3.5-flash
+    url: https://github.com/stepfun-ai/Step-3.5-Flash
+    type: repository
+    license: Apache-2.0
+    notes: Official repo with cookbooks, llama.cpp docs, vLLM patches
+
+  - id: github-steptronoss
+    url: https://github.com/stepfun-ai/SteptronOSS
+    type: repository
+    license: Apache-2.0
+    notes: Training framework for SFT/RLVR/eval
+
+  - id: github-step-deep-research
+    url: https://github.com/stepfun-ai/StepDeepResearch
+    type: repository
+    license: unknown
+    notes: Deep research tool
+
+  # === StepFun Blog & Platform Docs (no explicit redistribution license) ===
+
+  - id: stepfun-blog
+    url: https://static.stepfun.com/blog/step-3.5-flash/
+    type: blog_post
+    license: not-stated
+    notes: Launch announcement + benchmark charts. Paraphrase only.
+
+  - id: stepfun-api-quickstart
+    url: https://platform.stepfun.ai/docs/en/overview/quickstart
+    type: api_docs
+    license: not-stated
+    notes: OpenAI SDK setup + base URL
+
+  - id: stepfun-api-chat-completion
+    url: https://platform.stepfun.ai/docs/en/api-reference/chat/chat-completion-create
+    type: api_docs
+    license: not-stated
+    notes: POST /v1/chat/completions endpoint
+
+  - id: stepfun-api-models
+    url: https://platform.stepfun.ai/docs/en/api-reference/models/list
+    type: api_docs
+    license: not-stated
+    notes: GET /v1/models endpoint
+
+  - id: stepfun-api-tool-call
+    url: https://platform.stepfun.ai/docs/en/api-reference/tool-call
+    type: api_docs
+    license: not-stated
+    notes: Tool calling documentation
+
+  - id: stepfun-reasoning-guide
+    url: https://platform.stepfun.ai/docs/en/guide/reasoning
+    type: guide
+    license: not-stated
+    notes: Reasoning output format guide
+
+  - id: stepfun-step-plan-overview
+    url: https://platform.stepfun.ai/docs/en/step-plan/overview
+    type: api_docs
+    license: not-stated
+    notes: Step Plan integration overview
+
+  - id: stepfun-step-plan-terms
+    url: https://platform.stepfun.ai/docs/en/step-plan/terms
+    type: legal
+    license: contract-terms
+    notes: Paid service agreement — restricts resale/transfer
+
+  # === Technical Report ===
+
+  - id: arxiv-tech-report
+    url: https://arxiv.org/abs/2602.10604
+    type: paper
+    license: arXiv-perpetual-non-exclusive
+    notes: 67-page technical report. Cite, don't re-host.
+
+  # === Third-Party (Apache 2.0) ===
+
+  - id: vllm-recipes
+    url: https://github.com/vllm-project/recipes/blob/main/StepFun/Step-3.5-Flash.md
+    type: recipe
+    license: Apache-2.0
+    notes: vLLM serving commands and Step 3.5-specific flags
+
+  # === Third-Party (Provider-specific terms) ===
+
+  - id: nvidia-nim
+    url: https://build.nvidia.com/stepfun-ai/step-3.5-flash/modelcard
+    type: hosted_service
+    license: NVIDIA-Trial-ToS
+    notes: "Governed by NVIDIA API Trial Terms + NVIDIA Open Model License. Terms differ from self-hosted."

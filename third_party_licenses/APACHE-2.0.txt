@@ -1,0 +1,8 @@
+See the LICENSE file in the repository root for the full Apache License 2.0 text.
+
+This license applies to:
+- Step 3.5 Flash model weights (all variants)
+- Step 3.5 Flash official GitHub repository
+- SteptronOSS training framework
+- vLLM recipes
+- This repository's own code and documentation

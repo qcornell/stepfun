@@ -1,0 +1,21 @@
+name: Link Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * 1"  # Weekly on Mondays
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check links in docs
+        uses: lycheeverse/lychee-action@v1
+        with:
+          args: --verbose --no-progress "docs/**/*.md" "README.md" "examples/**/*.py" "examples/**/*.mjs"
+          fail: true
